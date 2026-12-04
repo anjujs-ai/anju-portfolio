@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anju J S — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Anju J S — Machine Learning, Artificial Intelligence, Programming, Research, and Teaching.">
+  <meta name="author" content="Anju J S">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anju J S — Personal Portfolio">
+  <meta property="og:description" content="Exploring Machine Learning, Artificial Intelligence, Programming, Research, and Teaching.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anju J S — Personal Portfolio">
+  <meta name="twitter:description" content="Exploring Machine Learning, Artificial Intelligence, Programming, Research, and Teaching.">
+
+  <!-- Inline SVG Favicon (AJS Monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23135D4D'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F5F2EB' font-family='Georgia,serif' font-size='24' font-weight='600'%3EAJS%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="draft-banner" class="draft-banner" role="status" hidden>
+    <div class="container draft-banner__inner">
+      <p id="draft-banner-text"></p>
+      <button id="dismiss-banner" class="draft-banner__close" type="button" aria-label="Dismiss draft notice">&times;</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#top" class="brand" aria-label="Anju J S — Home">
+        <span id="brand-monogram" class="brand__mark">AJS</span>
+        <span id="brand-name" class="brand__name">Anju J S</span>
+      </a>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle light or dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__primary reveal">
+          <p id="hero-eyebrow" class="eyebrow"></p>
+          <h1 id="hero-name" class="hero__name"></h1>
+          <p id="hero-headline" class="hero__headline"></p>
+          <p id="hero-positioning" class="placeholder-note"></p>
+          <p id="hero-location" class="hero__location" hidden></p>
+
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Get in Touch</a>
+            <a href="#work" class="btn btn--secondary">Explore Projects &darr;</a>
+          </div>
+        </div>
+
+        <aside class="folio-card reveal" aria-label="Profile dossier">
+          <div class="folio-card__top">
+            <div id="avatar-slot" class="avatar-slot" aria-label="Portrait placeholder">
+              <span id="avatar-initials" class="avatar-slot__initials">AJS</span>
+              <span class="avatar-slot__hint">Optional photo</span>
+            </div>
+            <div>
+              <span class="availability-badge">
+                <span class="availability-dot" aria-hidden="true"></span>
+                <span id="hero-availability"></span>
+              </span>
+              <p class="folio-card__label">Profile Dossier</p>
+            </div>
+          </div>
+
+          <dl class="dossier-list">
+            <div>
+              <dt>Core Focus</dt>
+              <dd id="dossier-focus"></dd>
+            </div>
+            <div>
+              <dt>Languages</dt>
+              <dd id="dossier-languages"></dd>
+            </div>
+            <div>
+              <dt>Interests</dt>
+              <dd id="dossier-interests"></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="section section--ruled">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">01 / Selected Work</span>
+          <h2>Projects &amp; Experiments</h2>
+          <p class="section-lead">Each entry is structured around problem, approach, personal contribution, and outcome. Replace these slots in <code>profile-data.js</code>.</p>
+        </div>
+
+        <div id="projects-list" class="projects-stack"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">02 / About</span>
+          <h2>Perspective &amp; Interests</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="panel panel--elevated reveal">
+            <h3>Introduction</h3>
+            <p id="about-intro" class="prose-lead"></p>
+
+            <div class="about-notes">
+              <div>
+                <h4>Working Style</h4>
+                <p id="about-style"></p>
+              </div>
+              <div>
+                <h4>Currently Exploring</h4>
+                <p id="about-exploring"></p>
+              </div>
+            </div>
+          </article>
+
+          <aside class="panel reveal">
+            <h3>Languages &amp; Personal Interests</h3>
+            <div class="meta-block">
+              <h4>Languages Known</h4>
+              <ul id="languages-list" class="pill-list"></ul>
+            </div>
+            <div class="meta-block">
+              <h4>Outside Technical Work</h4>
+              <ul id="interests-list" class="interest-grid"></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section--ruled">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">03 / Capabilities</span>
+          <h2>Skills Grouped by Practice</h2>
+          <p class="section-lead">Organized by capability rather than arbitrary proficiency percentages.</p>
+        </div>
+
+        <div id="skills-groups" class="skills-groups"></div>
+      </div>
+    </section>
+
+    <!-- Background: Education & Experience -->
+    <section id="background" class="section section--tinted">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index">04 / Background</span>
+          <h2>Education &amp; Experience</h2>
+        </div>
+
+        <div class="background-grid">
+          <article class="panel reveal">
+            <div class="panel-head">
+              <h3>Education</h3>
+              <span class="tag-pill">Academic Track</span>
+            </div>
+            <ol id="education-timeline" class="timeline"></ol>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-head">
+              <h3>Experience</h3>
+              <span class="tag-pill">Roles &amp; Initiatives</span>
+            </div>
+            <ol id="experience-timeline" class="timeline"></ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section--ruled">
+      <div class="container">
+        <div class="contact-layout reveal">
+          <div>
+            <span class="section-index">05 / Contact</span>
+            <h2>Start a Conversation</h2>
+            <p id="contact-note" class="section-lead"></p>
+          </div>
+
+          <div class="panel panel--elevated">
+            <div id="contact-cards" class="contact-cards"></div>
+            <p id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-name">Anju J S</span>. Static portfolio — content managed in <code>profile-data.js</code>.</p>
+      <a href="#top" class="footer-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="profile-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
